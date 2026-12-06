@@ -1,0 +1,83 @@
+{
+  "size_ladder": [
+    "X-Small",
+    "Small",
+    "Medium",
+    "Large",
+    "X-Large",
+    "2X-Large"
+  ],
+  "policy": {
+    "max_suspend_seconds": 600,
+    "target_suspend_seconds": 120,
+    "max_queued_share": 0.1,
+    "max_spill_share": 0.05,
+    "min_utilisation": 0.25,
+    "max_spend_share": 0.4,
+    "max_monitor_quota_credits": 5000
+  },
+  "warehouses": [
+    {
+      "name": "ETL_WH",
+      "size": "Large",
+      "auto_suspend": 60,
+      "auto_resume": true,
+      "resource_monitor": "ETL_MONITOR",
+      "team": "data-engineering"
+    },
+    {
+      "name": "BI_WH",
+      "size": "X-Large",
+      "auto_suspend": 3600,
+      "auto_resume": true,
+      "resource_monitor": "BI_MONITOR",
+      "team": "analytics"
+    },
+    {
+      "name": "ADHOC_WH",
+      "size": "Medium",
+      "auto_suspend": null,
+      "auto_resume": false,
+      "resource_monitor": null,
+      "team": "analytics"
+    },
+    {
+      "name": "ML_WH",
+      "size": "Small",
+      "auto_suspend": 120,
+      "auto_resume": true,
+      "resource_monitor": "ML_MONITOR",
+      "team": "ml"
+    },
+    {
+      "name": "REPORTING_WH",
+      "size": "Medium",
+      "auto_suspend": 300,
+      "auto_resume": true,
+      "resource_monitor": "REPORTING_MONITOR",
+      "team": "analytics"
+    }
+  ],
+  "resource_monitors": [
+    {
+      "name": "ETL_MONITOR",
+      "credit_quota": 2000,
+      "suspend_at_pct": 100
+    },
+    {
+      "name": "BI_MONITOR",
+      "credit_quota": 9000,
+      "suspend_at_pct": 100
+    },
+    {
+      "name": "ML_MONITOR",
+      "credit_quota": 800,
+      "suspend_at_pct": 90
+    },
+    {
+      "name": "REPORTING_MONITOR",
+      "credit_quota": 1500,
+      "suspend_at_pct": 100
+    }
+  ]
+}

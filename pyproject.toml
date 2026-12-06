@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "snowflake-cost-governance"
+version = "0.1.0"
+description = "Warehouse sizing, suspend, resource-monitor, cost and RBAC governance checks"
+requires-python = ">=3.10"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

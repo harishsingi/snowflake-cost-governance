@@ -1,0 +1,47 @@
+[
+  {
+    "warehouse": "ETL_WH",
+    "queries": 4200,
+    "queued_queries": 60,
+    "spilled_queries": 40,
+    "credits": 1450.0,
+    "active_hours": 310.0,
+    "idle_hours": 50.0
+  },
+  {
+    "warehouse": "BI_WH",
+    "queries": 900,
+    "queued_queries": 5,
+    "spilled_queries": 0,
+    "credits": 2100.0,
+    "active_hours": 90.0,
+    "idle_hours": 600.0
+  },
+  {
+    "warehouse": "ADHOC_WH",
+    "queries": 300,
+    "queued_queries": 10,
+    "spilled_queries": 5,
+    "credits": 650.0,
+    "active_hours": 120.0,
+    "idle_hours": 400.0
+  },
+  {
+    "warehouse": "ML_WH",
+    "queries": 2600,
+    "queued_queries": 520,
+    "spilled_queries": 390,
+    "credits": 480.0,
+    "active_hours": 200.0,
+    "idle_hours": 20.0
+  },
+  {
+    "warehouse": "REPORTING_WH",
+    "queries": 1800,
+    "queued_queries": 30,
+    "spilled_queries": 10,
+    "credits": 320.0,
+    "active_hours": 150.0,
+    "idle_hours": 40.0
+  }
+]

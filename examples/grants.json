@@ -1,0 +1,32 @@
+[
+  {
+    "grantee_role": "ETL_LOADER",
+    "privilege": "SELECT",
+    "object_type": "TABLE",
+    "object_name": "CURATED.ORDERS"
+  },
+  {
+    "grantee_role": "ANALYST",
+    "privilege": "SELECT",
+    "object_type": "VIEW",
+    "object_name": "MARTS.DAILY_REVENUE"
+  },
+  {
+    "grantee_role": "ANALYST",
+    "privilege": "ALL",
+    "object_type": "DATABASE",
+    "object_name": "RAW"
+  },
+  {
+    "grantee_role": "ACCOUNTADMIN",
+    "privilege": "OWNERSHIP",
+    "object_type": "WAREHOUSE",
+    "object_name": "ETL_WH"
+  },
+  {
+    "grantee_role": "REPORTING",
+    "privilege": "USAGE",
+    "object_type": "WAREHOUSE",
+    "object_name": "REPORTING_WH"
+  }
+]
